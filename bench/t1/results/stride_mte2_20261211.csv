@@ -1,0 +1,4 @@
+case,rows,width,stride,median_ms,vs_tight_pct,bad,note
+stride_mte2,4096,4032,4032,0.0286,0.00,0,official ascendc_library + ACLRT_LAUNCH_KERNEL; L2-resident(33MB<168MB)
+stride_mte2,4096,4032,4096,0.0293,2.45,0,same kernel; only stride changes
+stride_mte2,4096,4032,4160,0.0296,3.50,0,same kernel; only stride changes
